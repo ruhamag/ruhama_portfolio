@@ -1,0 +1,121 @@
+.contact {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    margin: 80px 170px;
+    
+}
+.contact h1 {
+ font-size: 40px;
+}
+
+.contact-section{
+    display: flex;
+    gap:150px;
+}
+.contact-left{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.contact-left h2{
+    font-size:50px;
+    font-weight: 700;
+    background: linear-gradient(267deg, #ff5e5e 8%, #E23C64 34%, #FFD464 60%, #fe83a2 82%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.contact-left p {
+    font-size:15px ;
+    max-width: 550px;
+}
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap:30px;
+
+}
+.contact-right{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 30px;
+}
+.contact-right label {
+    font-weight: 500;
+}
+.contact-right input {
+    border: none;
+    width: 700px;
+    height: 78px;
+    padding-left: 20px;
+    border-radius: 4px;
+    background: white;
+    color: rgb(83, 82, 81);
+    
+    font-size: 15px;
+}
+.contact-right textarea {
+    border: none;
+    width: 650px;
+    height: 78px;
+    padding: 25px;
+    border-radius: 4px;
+    background: white;
+    color: rgb(83, 82, 81);
+    
+    font-size: 15px;
+}
+.contact-submit{
+    border: none;
+    color: black;
+    border-radius: 30px;
+    background:linear-gradient(267deg, #ff5e5e 8%, #E23C64 34%, #FFD464 60%, #fe83a2 82%) ;
+    font-size: 15px;
+    padding: 10px 40px;
+    margin-bottom: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.contact-submit:hover{
+    transform: scale(1.05);
+}
+
+@media (max-width:658px){
+    .contact{
+        gap: 50px;
+        margin: 50px 70px;
+        align-items: start;
+    }
+    .contact-section{
+        flex-direction: column;
+    }
+    .contact-left h2{
+        font-size: 35px;
+    }
+    .contact-left{
+        margin-bottom: -30px;
+    }
+    .contact h1{
+        margin-left: 100px;
+    }
+    .contact-right input {
+        width: 450px;
+    }
+    .contact-right textarea{
+        width: 400px;
+    }
+    .contact-submit{
+        padding: 7px 20px;
+    }
+}
+@media (min-width:658px) and (max-width:1200px){
+    .contact-section{
+        flex-direction: column;
+    }
+   
+}
+    

@@ -1,0 +1,77 @@
+.home{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 35px;
+    margin-top: 200px;
+    margin-bottom: 100px;
+    
+}
+
+.home h1 {
+    font-size: 40px;
+}
+
+.home-paragraph{
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.home-buttons {
+    margin-top: 20px;
+    display: flex;
+    gap: 100px;
+}
+.connect {
+    color: black;
+    background:linear-gradient(267deg, #ff5e5e 8%, #E23C64 34%, #FFD464 60%, #fe83a2 82%) ;
+    height: 40px;
+    width: 150px;
+    border-radius: 12px;
+    border: none;
+    font-weight: 600;
+    transition: 0.5s;
+}
+.download {
+    color: #ac274f;
+    height: 30px;
+    width: 150px;
+    border-radius: 12px;
+    border: solid 2px #ac274f;;
+    font-weight: 600;
+    background-color: #f2ddbb;
+    transition: 0.5s;
+    text-decoration: none;
+    text-align: center;
+    padding-top: 7px;
+}
+.connect:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.download:hover {
+  transform: scale(1.05);
+  cursor: pointer;  
+}
+
+@media (max-width: 658px){
+    .home h1{
+        font-size: 32px;
+    }
+    .home-paragraph{
+        width: 500px;
+    }
+    .home-buttons{
+        gap: 50px;
+    }
+    
+}
+@media (min-width:658px) and (max-width:1200px){
+    .home h1{
+        font-size:35px ;
+    }
+    .home-paragraph{
+        width:700px ;
+    }
+}

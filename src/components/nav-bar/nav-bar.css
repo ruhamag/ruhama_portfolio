@@ -1,0 +1,100 @@
+.navbar {
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 170px;
+}
+ .navbar ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    font-size: 20px;
+    font-style: normal;
+}
+.logo {
+    font-family: 'my soul', cursive;
+    display: flex;
+}
+
+.nav-button {
+    color: black;
+    background:linear-gradient(267deg, #ff5e5e 8%, #E23C64 34%, #FFD464 60%, #fe83a2 82%) ;
+    height: 40px;
+    width: 150px;
+    border-radius: 12px;
+    border: none;
+    font-weight: 600;
+    transition: 0.5s;
+}
+button:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.navbar ul:hover {
+    cursor: pointer;
+}
+.anchor-link {
+    text-decoration: none;
+    color: #ac274f;
+}
+.anchor-button {
+  text-decoration: none;
+    color: black;  
+}
+.nav-mob-close{
+    display: none;
+}
+.nav-mob-open{
+    display: none;
+}
+
+@media (max-width: 658px){
+    .navbar{
+        margin: 10px 20px;
+        
+    }
+    .nav-button{
+        display: none;
+    }
+    .nav-mob-open{
+      display: block;
+      position: fixed;
+      right: 30px;
+    }
+    .nav-mob-close{
+        display: block;
+        position: relative;
+        top: 30px;
+        left: 200px;
+        width: 30px;
+    }
+    .navbar-component ul{
+        position: fixed;
+        flex-direction: column;
+        align-items: start;
+        top: 0;
+        gap: 30px;
+        background-color:antiquewhite;
+        width: 250px;
+        height: 100%;
+        z-index: 2;
+        transition: right 0.5s;
+        right: -350px;
+    }
+    .navbar-component ul li{
+        font-size: 20px;
+        padding-left: 100px;
+        flex-direction: row;
+        gap: 20px;
+    }
+   
+}
+ @media (min-width:658px) and (max-width: 1200px){
+        .nav-button{
+            display: none;
+        }
+        .navbar{
+            margin: 15px 30px;
+        }
+    }

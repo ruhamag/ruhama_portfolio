@@ -1,0 +1,22 @@
+.footer{
+    padding: 35px 100px;
+    background-color: #2e2e2e;
+    color: white;
+    text-align: center;
+    
+}
+.footer .socials{
+    display: flex;
+    gap:50px;
+    justify-content: center;
+    margin-top: 10px;
+}
+.socials a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3;
+}
+ a:hover{
+    transform: scale(1.05);
+    color: rgb(180, 83, 99);
+}
